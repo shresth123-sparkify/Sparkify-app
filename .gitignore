@@ -54,3 +54,9 @@ yarn-error.*
 /.claude/
 /.impeccable/
 /st_pauls_ui_ux_brief_for_claude.md
+
+# project docs, kept local only
+/DESIGN.md
+/PRODUCT.md
+/TODO.md
+/motivational.md

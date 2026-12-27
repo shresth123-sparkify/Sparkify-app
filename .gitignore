@@ -39,3 +39,18 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# private: real student data, kept local only
+/demo info.md
+/assets/Screenshot_*.png
+/assets/profile-design-A.png
+/.impeccable/review/
+/.impeccable/questions/
+/.claude/settings.local.json
+
+# AI / design-tool files, kept local only
+/CLAUDE.md
+/AGENTS.md
+/.claude/
+/.impeccable/
+/st_pauls_ui_ux_brief_for_claude.md

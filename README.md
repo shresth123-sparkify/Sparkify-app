@@ -1,9 +1,6 @@
 # SPdash
 
 A student companion app for **St. Paul's High School, Hajipur**, built to feel like a modern student app instead of a cluttered school ERP. It puts what matters today first: your classes, homework, tests and notices. Everything else is two taps away.
-
-> Proudly ~80% human made.
-
 ## Why
 
 The school's current app works, but it's a crowded dashboard where everything has the same weight. SPdash is an attempt to make it calm, quick to read and actually motivating to open, so students can get ready for the next school day at home in a few seconds.
